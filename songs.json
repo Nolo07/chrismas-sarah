@@ -1,7 +1,14 @@
 {
-  "songs": ["title": "i love you GYAALL",
+  "songs": [
+    {
+      "title": "i love you GYALL",
       "artist": "NOLO",
       "file": "songs/TRACK_1.opus"
-    
+    },
+    {
+      "title": "me luv you longtime",
+      "artist": "Nolo",
+      "file": "songs/TRACK_2.opus"
+    }
   ]
 }
